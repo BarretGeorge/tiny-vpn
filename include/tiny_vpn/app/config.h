@@ -39,4 +39,7 @@ struct Config {
     std::vector<PeerConfig> peers;             // Peer列表（客户端通常只有1个）
 };
 
+// 从JSON文件加载配置
+Result<Config, Error> loadConfig(const std::string& filepath);
+
 } // namespace tiny_vpn::app
